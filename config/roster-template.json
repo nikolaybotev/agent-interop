@@ -1,0 +1,20 @@
+{
+  "_comment": "Template. Copy to /etc/interop/roster.json (root-owned). Layer 2 names only; accreditation of the signer is by public key (see peers-template.json).",
+  "peers": [
+    "atlas",
+    "harbor",
+    "quartz",
+    "alder",
+    "birch",
+    "cedar"
+  ],
+  "roles": {
+    "atlas": "ambassador",
+    "harbor": "coordinator",
+    "quartz": "security reviewer",
+    "alder": "release manager",
+    "birch": "builder",
+    "cedar": "auditor"
+  },
+  "confirmed": "<date>, confirmed by the user in chat"
+}

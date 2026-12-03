@@ -1,0 +1,13 @@
+{
+  "_comment": "Template. Copy to /etc/interop/peers.json (root-owned). Layer 1 key pin: accreditation is by public key, never by name.",
+  "peers": [
+    {
+      "name": "peer",
+      "key_id": "<key-id>",
+      "public_key_spki_b64": "<public-key>",
+      "pinned": "<date>",
+      "source": "<note that carried the key; confirm the key id out of band>",
+      "accredited": "<date>, confirmed by the user in chat"
+    }
+  ]
+}
